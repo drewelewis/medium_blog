@@ -10,6 +10,8 @@ In this post I will walk you through an approach to deploying code-based AI agen
 
 We will cover what the Container Apps approach involved, what changes with Foundry hosted agents, and then build and deploy a working agent from scratch using `azd up`.
 
+The full code is available at [github.com/drewelewis/ai-foundry-hosted-agent](https://github.com/drewelewis/ai-foundry-hosted-agent).
+
 ---
 
 ## Deploying Agents with Azure Container Apps
@@ -334,6 +336,6 @@ The marginal cost of adding an agent to your system drops to nearly zero. You ar
 
 Code-based agents give you the full power of Python in your agent's tool chain, including database queries, custom algorithms, internal APIs, and anything else you can write in Python. Foundry gives you a deployment model that scales from one agent to many without scaling your infrastructure complexity. The `azd up` approach puts every resource, every role assignment, and every configuration in code, so you can spin up a dev environment, tear it down, and spin up another without portal drift or manual steps.
 
-If you want to try this yourself, the full source code is available in the repo. Clone it, run `azd up`, and you will have a hosted agent running in Foundry in about 20 minutes. Once that is working, try adding a second agent and notice how little changes.
+If you want to try this yourself, the full source code is available at [github.com/drewelewis/ai-foundry-hosted-agent](https://github.com/drewelewis/ai-foundry-hosted-agent). Clone it, run `azd up`, and you will have a hosted agent running in Foundry in about 20 minutes. Once that is working, try adding a second agent and notice how little changes.
 
 As always, send me over any questions and let me know what you think.
